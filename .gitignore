@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.venv312/
+.venv_d312/
+.autoanno-venv/
+.ultralytics/
+Ultralytics/
+
+# Generated outputs
+outputs/
+outputs_test/
+*.mp4
+*.webm
+*.mkv
+*.mov
+*.avi
+*.jpg
+*.jpeg
+*.png
+*.xml
+*.json
+
+# Local FFmpeg bundle from the current workspace
+bin/
+doc/
+presets/
+README.txt
+
+# Model weights
+*.pt
+*.onnx
+*.engine
+
+# Local/editor files
+.DS_Store
+.idea/
+.vscode/
